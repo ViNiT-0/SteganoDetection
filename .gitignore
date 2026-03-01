@@ -1,0 +1,8 @@
+venv/
+raw_images/
+data/
+data_small/
+__pycache__/
+*.pyc
+*.pth
+.DS_Store
